@@ -1,3 +1,7 @@
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/feng-fyc/sunnyfield-valley-open-world/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/feng-fyc/sunnyfield-valley-open-world/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
 # Sunnyfield Valley — an open world you can walk and drive
 
 An original open-world game for the make.fun bounty
@@ -5,6 +9,8 @@ An original open-world game for the make.fun bounty
 Built from scratch in this session: all art is procedural canvas drawing,
 all sounds are tiny WebAudio beeps — no copied assets, no network requests,
 plays offline from its own files in a desktop browser.
+
+Entry for the [make.fun bounty “Make the best open world game”](https://make.fun/bounty/best-open-world-game-20261224-0000).
 
 ## The world
 
